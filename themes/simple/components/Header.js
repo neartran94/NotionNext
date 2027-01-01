@@ -3,6 +3,7 @@ import { siteConfig } from '@/lib/config'
 import SmartLink from '@/components/SmartLink'
 import CONFIG from '../config'
 import SocialButton from './SocialButton'
+import { useGlobal } from '@/lib/global'
 
 /**
  * 网站顶部
@@ -10,6 +11,7 @@ import SocialButton from './SocialButton'
  */
 export default function Header(props) {
   const { siteInfo } = props
+  const { locale } = useGlobal()
   const ANALYTICS_BUSUANZI_ENABLE = siteConfig('ANALYTICS_BUSUANZI_ENABLE')
 
   return (
@@ -46,11 +48,11 @@ export default function Header(props) {
         {ANALYTICS_BUSUANZI_ENABLE && (
           <div className='flex justify-center mt-2 text-sm text-gray-500 dark:text-gray-300'>
             <span className='hidden busuanzi_container_site_pv whitespace-nowrap'>
-              访问量 <span className='busuanzi_value_site_pv' />
+              {locale.COMMON.VIEWS} <span className='busuanzi_value_site_pv' />
             </span>
             <span className='hidden busuanzi_container_site_uv whitespace-nowrap'>
               <span className='mx-1'>·</span>
-              访客数 <span className='busuanzi_value_site_uv' />
+              {locale.COMMON.VISITORS} <span className='busuanzi_value_site_uv' />
             </span>
           </div>
         )}

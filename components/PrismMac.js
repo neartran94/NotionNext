@@ -313,13 +313,13 @@ export const openCodeSidePanel = ({
   const backdrop = document.createElement('button')
   backdrop.type = 'button'
   backdrop.className = 'code-side-panel-backdrop'
-  backdrop.setAttribute('aria-label', '关闭代码预览侧栏')
+  backdrop.setAttribute('aria-label', 'Đóng khung xem code')
   backdrop.addEventListener('click', closeCodeSidePanel)
 
   const drawer = document.createElement('aside')
   drawer.className = 'code-side-panel-drawer'
   drawer.setAttribute('role', 'dialog')
-  drawer.setAttribute('aria-label', '代码预览侧栏')
+  drawer.setAttribute('aria-label', 'Khung xem code')
   drawer.setAttribute('aria-modal', 'true')
 
   const header = document.createElement('div')
@@ -345,7 +345,7 @@ export const openCodeSidePanel = ({
   const copyButton = document.createElement('button')
   copyButton.type = 'button'
   copyButton.className = 'code-side-panel-copy'
-  copyButton.textContent = '复制'
+  copyButton.textContent = 'Sao chép'
   const copyCode = async () => {
     const originalText = copyButton.textContent
 
@@ -354,9 +354,9 @@ export const openCodeSidePanel = ({
         throw new Error('Clipboard unavailable')
       }
       await navigator.clipboard.writeText(text)
-      copyButton.textContent = '已复制'
+      copyButton.textContent = 'Đã sao chép'
     } catch {
-      copyButton.textContent = '复制失败'
+      copyButton.textContent = 'Sao chép thất bại'
     }
 
     window.setTimeout(() => {
@@ -370,8 +370,8 @@ export const openCodeSidePanel = ({
   const closeButton = document.createElement('button')
   closeButton.type = 'button'
   closeButton.className = 'code-side-panel-close'
-  closeButton.setAttribute('aria-label', '关闭代码预览侧栏')
-  closeButton.textContent = '关闭'
+  closeButton.setAttribute('aria-label', 'Đóng khung xem code')
+  closeButton.textContent = 'Đóng'
   closeButton.addEventListener('click', closeCodeSidePanel)
 
   actions.appendChild(copyButton)
@@ -455,8 +455,8 @@ const createCodeSidePanelButton = ({ language, label, lineCount, code }) => {
   const button = document.createElement('button')
   button.type = 'button'
   button.className = 'collapse-side-panel-button'
-  button.textContent = '在侧栏查看'
-  button.setAttribute('aria-label', `在侧栏查看 ${label}`)
+  button.textContent = 'Xem ở khung bên'
+  button.setAttribute('aria-label', `Xem ${label} ở khung bên`)
   button.addEventListener('click', event => {
     event.stopPropagation()
     openCodeSidePanel({

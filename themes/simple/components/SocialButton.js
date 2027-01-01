@@ -73,7 +73,7 @@ const SocialButton = () => {
             target='_blank'
             rel='noreferrer'
             href={siteConfig('CONTACT_JUEJIN')}
-            title={'稀土掘金'}>
+            title={'Juejin'}>
             <i className='fab fa-juejin transform hover:scale-125 duration-150' />
           </a>
         )}
