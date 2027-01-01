@@ -5,7 +5,7 @@ export default function DisableCopy() {
     const html = document.getElementsByTagName('html')[0]
     const handleCopy = event => {
       event.preventDefault()
-      alert('抱歉，本网页内容不可复制！')
+      alert('Xin lỗi, nội dung trang này không được phép sao chép!')
     }
 
     html.classList.add('forbid-copy')

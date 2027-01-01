@@ -23,24 +23,24 @@ module.exports = {
   COZE_SRC_URL:
     process.env.NEXT_PUBLIC_COZE_SRC_URL ||
     'https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/0.1.0-beta.6/libs/cn/index.js',
-  COZE_TITLE: process.env.NEXT_PUBLIC_COZE_TITLE || 'NotionNext助手',
+  COZE_TITLE: process.env.NEXT_PUBLIC_COZE_TITLE || 'Trợ lý blog',
 
   // Chatbase 机器人 @see https://www.chatbase.co/
   CHATBASE_ID: process.env.NEXT_PUBLIC_CHATBASE_ID || null,
 
   // OpenAI compatible AI chat proxy. Keep API keys on the server only.
   AI_CHAT_API: process.env.NEXT_PUBLIC_AI_CHAT_API || '',
-  AI_CHAT_TITLE: process.env.NEXT_PUBLIC_AI_CHAT_TITLE || 'AI 助手',
+  AI_CHAT_TITLE: process.env.NEXT_PUBLIC_AI_CHAT_TITLE || 'Trợ lý AI',
   AI_CHAT_WELCOME:
     process.env.NEXT_PUBLIC_AI_CHAT_WELCOME ||
-    '你好，我是这个站点的 AI 助手。你可以问我站点内容相关问题。',
+    'Xin chào, mình là trợ lý AI của blog này. Bạn có thể hỏi về nội dung bài viết.',
 
   // 自建 AI 助手服务端代理；为空时不显示
   DOCS_CHAT_API: process.env.NEXT_PUBLIC_DOCS_CHAT_API || '',
-  DOCS_CHAT_TITLE: process.env.NEXT_PUBLIC_DOCS_CHAT_TITLE || 'AI 助手',
+  DOCS_CHAT_TITLE: process.env.NEXT_PUBLIC_DOCS_CHAT_TITLE || 'Trợ lý AI',
   DOCS_CHAT_WELCOME:
     process.env.NEXT_PUBLIC_DOCS_CHAT_WELCOME ||
-    '你好，我是这个站点的 AI 助手。你可以问我站点内容相关问题。',
+    'Xin chào, mình là trợ lý AI của blog này. Bạn có thể hỏi về nội dung bài viết.',
 
   // Dify 聊天机器人 @see https://dify.ai/
   DIFY_CHATBOT_ENABLED: process.env.NEXT_PUBLIC_DIFY_CHATBOT_ENABLED || false,
@@ -56,10 +56,10 @@ module.exports = {
   // Tangly Copilot 双站 AI 数字主理人与私人秘书系统
   COPILOT_ENABLE: process.env.NEXT_PUBLIC_COPILOT_ENABLE || false,
   COPILOT_BRAND_NAME:
-    process.env.NEXT_PUBLIC_COPILOT_BRAND_NAME || 'Tangly Copilot',
+    process.env.NEXT_PUBLIC_COPILOT_BRAND_NAME || 'Blog Copilot',
   COPILOT_STATUS_TEXT:
     process.env.NEXT_PUBLIC_COPILOT_STATUS_TEXT ||
-    '数字主理人在线 · 已同步双站实战复盘与工具库',
+    '',
   COPILOT_FREE_DAILY_TURNS:
     process.env.NEXT_PUBLIC_COPILOT_FREE_DAILY_TURNS || 8,
   COPILOT_UNLOCKED_DAILY_TURNS:
@@ -69,34 +69,8 @@ module.exports = {
   COPILOT_API_BASE:
     process.env.NEXT_PUBLIC_COPILOT_API_BASE || '/api/copilot',
   COPILOT_MAIN_SITE_URL:
-    process.env.NEXT_PUBLIC_COPILOT_MAIN_SITE_URL || 'https://www.tangly1024.com',
+    process.env.NEXT_PUBLIC_COPILOT_MAIN_SITE_URL || '',
   COPILOT_SERVICES_OFFER:
     process.env.NEXT_PUBLIC_COPILOT_SERVICES_OFFER ||
-    JSON.stringify([
-      {
-        id: 'ai-workflow',
-        title: 'AI 一人公司与自动化工作流 1v1 架构诊断',
-        tag: '高客单定制咨询',
-        description:
-          '拆解只读规划 + 本地执行的多 Agent 研发/内容工作流，匹配真实业务瓶颈给落地方案。',
-        ctaLabel: '预约 1v1 架构诊断'
-      },
-      {
-        id: 'ip-notionnext',
-        title: '个人 IP 内容系统 & NotionNext 商业官网定制',
-        tag: '建站与增长交付',
-        description:
-          '从内容定位、双站导流闭环到深度定制主题与 AI 顾问系统一体化交付。',
-        ctaLabel: '咨询官网与系统定制'
-      },
-      {
-        id: 'main-site-tools',
-        title: 'Tangly 主站在线工具矩阵体验',
-        tag: '免费引流入口',
-        description:
-          '直接体验 Tangly Starter、Tangly Risk Lab 等开源与在线实战工具。',
-        url: 'https://www.tangly1024.com',
-        ctaLabel: '前往主站免费体验'
-      }
-    ])
+    '[]'
 }

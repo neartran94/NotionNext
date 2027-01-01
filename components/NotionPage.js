@@ -36,7 +36,7 @@ const NotionPage = ({ post, className }) => {
   useEffect(() => {
     const root = articleRef.current
     if (!root) return
-    const fallbackTitle = post?.title ? `${post.title} 配图` : 'Tangly 实战配图'
+    const fallbackTitle = post?.title ? `${post.title} - hình minh họa` : 'Hình minh họa'
     const imgs = root.querySelectorAll('img')
     imgs.forEach((img, idx) => {
       const currentAlt = (img.getAttribute('alt') || '').trim()
